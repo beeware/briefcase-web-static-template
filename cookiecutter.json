@@ -5,17 +5,9 @@
     "homepage": "https://example.com",
     "app_name": "{{ cookiecutter.formal_name|lower|replace(' ', '-') }}",
     "module_name": "{{ cookiecutter.app_name|replace('-', '_') }}",
-    "author": "Example Corporation",
-    "bundle": "com.example",
-    "splash_background_color": "#FFFFFF",
     "version": "1.0",
     "build": "1",
     "python_version": "3.X.0",
-    "style_framework": [
-        "Shoelace v2.3",
-        "Bootstrap v4.6",
-        "None"
-    ],
     "_copy_without_render": [
         ".gitignore",
         "*.png"
